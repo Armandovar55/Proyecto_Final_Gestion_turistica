@@ -1,0 +1,278 @@
+/* Fuentes modernas desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.hero-text {
+  display: inline-block;
+  background: rgba(0, 102, 153, 0.7); /* Efecto del rectangulo*/
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);  /* sombra para relieve*/
+}
+
+header {
+  background: #006699;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  position: relative;
+  display: inline-block;
+  color: white;  /* color base */
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 12px;  /* espacio para que se vea bien */
+  transition: color 0.3s;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background: #0099ff;
+  transition: width 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+nav a:hover {
+  color: #0099ff;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* Estilo del ícono (Soporte y Ayuda) */
+.soporte a{
+  position: relative;
+  display: inline-block;
+}
+
+.soporte img {
+  height: 24px;
+  width: 24px;
+  filter: invert(100%); 
+  transition: transform 0.3s;
+}
+
+/* Animación al pasar el cursor */
+.soporte a:hover img {
+  transform: scale(1.2);
+  filter: invert(50%) sepia(100%) saturate(500%) hue-rotate(180deg);
+}
+
+/* Tooltip oculto por defecto */
+.tooltip {
+  visibility: 0;
+  opacity: 0;
+  background: #006699;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  padding: 6px 10px;
+  position: absolute;
+  bottom: -40px; 
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  transition: opacity 0.3s;
+  font-size: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Mostrar tooltip al pasar el cursor */
+.soporte a:hover .tooltip {
+  visibility: visible;
+  opacity: 1;
+}
+
+.hero {
+  background: url('../images/destinos/ManuelAntonio.jpeg') no-repeat center center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 40px;
+}
+
+.busqueda input, .busqueda button {
+  padding: 10px;
+  margin: 5px;
+}
+
+.destinos {
+  padding: 40px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+  
+}
+
+.cards::-webkit-scrollbar {
+  height: 8px; /* tamaño de la barra */
+}
+
+.cards::-webkit-scrollbar-thumb {
+  background: #006699; /* color de la barra */
+  border-radius: 4px;
+}
+
+.card {
+  width: 300px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card h3 {
+  margin: 12px 0;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 16px;
+}
+
+footer{
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre logo y texto */
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo img {
+  height: 90px;
+  width: auto;
+}
+
+
+.scroll-container {
+  position: relative;
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 102, 153, 0.8);
+  color: white;
+  border: none;
+  font-size: 20px;
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.scroll-btn.left {
+  left: 5px;
+}
+
+.scroll-btn.right {
+  right: 5px;
+}
+
+.scroll-btn:hover {
+  background: #0099ff;
+}
+
+/* ---- Boton de Ver Más Destinos ---- */
+.btn-ver-mas {
+  display: inline-block;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #006699, #0099ff); /* degradado*/
+  color: white;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 03s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-ver-mas:hover {
+  background: linear-gradient(90deg, #0099ff, #00ccff); /* cambia el degradado */
+  transform: scale(1.05); /* efecto de zoom */
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* mensaje de Alerta de cierre de sesion*/
+
+.alert {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #d4edda;
+  color: #155724;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  z-index: 1000;
+  animation: fadeOut 3s forwards;
+}
+
+/* Animación para que desaparezca */
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+.alert.success {
+  border-left: 6px solid #28a745;
+}

@@ -1,0 +1,196 @@
+.login {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+details {
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+  background: #f9f9f9;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  background: #006699;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  list-style: none;
+}
+
+summary:hover {
+  background: #0099ff;
+}
+
+details[open]{
+  background: #eef7fb;
+}
+
+/* Título */
+.login h1 {
+  color: #006699;
+  margin-bottom: 20px;
+}
+
+/* Botones de opciones */
+.opciones {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px; /* espacio uniforme entre botones */
+  margin: 20px 0;
+}
+
+.btn-opcion {
+  background: #006699;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+  display: block;
+  text-align: center;
+  margin: 10px auto;
+}
+
+.btn-opcion:hover {
+  background: #0099ff;
+}
+
+/* Formularios */
+.form-login, .form-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+  text-align: left;
+}
+
+/* Grupos de inputs con ícono*/
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.input-group .icon {
+  width: 22px;
+  height: 22px;
+  filter: invert(50%) sepia(100%) saturate(500%) hue-rotate(180deg);
+}
+
+input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+}
+
+/* Botón de login/registro */
+.btn-login {
+  background: #006699;
+  color: white;
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-login:hover {
+  background: #0099ff;
+}
+
+/* Redes sociales */
+.social-login {
+  margin: 25px 0;
+  text-align: center;
+}
+
+.btn-social {
+  margin: 5px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.google { background: #db4437; color: white; }
+.facebook { background: #4267B2; color: white; }
+.apple { background: black; color: white; }
+
+/* Botón regresar */
+.btn-regresar {
+  display: inline-block;
+  margin-top: 15px;
+  background: #006699;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.btn-regresar:hover {
+  background: #0099ff;
+}
+
+/* Para mostrar un solo formulario a la vez */
+.oculto {
+  display: none;
+}
+
+/* Mostrar login solo si está seleccionado */
+#opLogin:checked ~ .form-login {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  animation: fadeSlide 0.5s ease forwards;
+}
+
+#opRegistro:checked ~ .form-registro {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+  animation: fadeSlide 0.5s ease forwards;
+}
+
+/* Animacion */
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*Ocultar subtítulo cuando se abre un formulario */
+#opLogin:checked ~ .subtitulo,
+#opRegistro:checked ~ .subtitulo {
+  display: none;
+}
+
+/* Centrado */
+.centrado {
+  text-align: center;
+}
+
+

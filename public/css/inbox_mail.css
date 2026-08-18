@@ -1,0 +1,43 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.inbox-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-width: 500px;
+  width: 100%;
+}
+
+.mail-icon {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.mail {
+  background: #e0f7fa;
+  border: 2px solid #00796b;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+  text-align: left;
+}
+
+.mail h2 {
+  margin: 0 0 10px;
+  color: #0078d7;
+}
+
+.mail p {
+  margin: 0 0 10px;
+  color: #555;
+}

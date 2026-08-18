@@ -1,0 +1,93 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #F4F6F9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.error-container {
+  max-width: 500px;
+  width: 100%;
+}
+
+.error-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.error-icon {
+  width: 60px;
+  height: 60px;
+  background: #ffc107;
+  border: 3px solid #fff3cd;
+  border-radius: 12%;
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  margin-bottom: 15px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.error-card h1 {
+  color: #dc3545;
+  margin-bottom: 15px;
+}
+
+.error-card p {
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-icon {
+  width: 20px;
+}
+
+.retry {
+  background: #0078d7;
+  color: #fff;
+  border: 2px solid #00796b;
+  border-radius: 6px;
+}
+
+.retry:hover {
+  background: #005fa3;
+  border-color: #004d40;
+}
+
+.recover {
+  background: #e0f7fa;
+  color: #004d40;
+  border: 2px solid #00796b;
+  border-radius: 6px;
+}
+
+.recover:hover {
+  background: #b2ebf2;
+  border-color: #004d40;
+}
